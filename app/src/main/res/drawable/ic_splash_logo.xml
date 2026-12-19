@@ -1,0 +1,35 @@
+<!-- Little Puzzle World splash logo: friendly mascot face inside a rounded brand tile -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- Brand tile background (turquoise) -->
+    <path
+        android:fillColor="#1ABC9C"
+        android:pathData="M10,10 h108 c6.6,0 12,5.4 12,12 v108 c0,6.6 -5.4,12 -12,12 H10 c-6.6,0 -12,-5.4 -12,-12 V22 c0,-6.6 5.4,-12 12,-12 z" />
+
+    <!-- Mascot face (yellow) - rounded head -->
+    <path
+        android:fillColor="#F1C40F"
+        android:pathData="M46,56 c-9,0 -16,10 -16,20 c0,11 10,21 16,21 c6,0 12,-6 14,-14 c2,8 8,14 14,14 c6,0 16,-10 16,-21 c0,-10 -7,-20 -16,-20 z" />
+
+    <!-- Left eye -->
+    <path
+        android:fillColor="#2C3E50"
+        android:pathData="M54,64 c-1.5,0 -2.5,1 -2.5,2.5 c0,1.5 1,2.5 2.5,2.5 c1.5,0 2.5,-1 2.5,-2.5 c0,-1.5 -1,-2.5 -2.5,-2.5 z" />
+    <!-- Right eye -->
+    <path
+        android:fillColor="#2C3E50"
+        android:pathData="M74,64 c-1.5,0 -2.5,1 -2.5,2.5 c0,1.5 1,2.5 2.5,2.5 c1.5,0 2.5,-1 2.5,-2.5 c0,-1.5 -1,-2.5 -2.5,-2.5 z" />
+    <!-- Smile -->
+    <path
+        android:fillColor="#2C3E50"
+        android:pathData="M56,70 Q64,78 72,70" />
+
+    <!-- Puzzle piece accent (light turquoise) top-right -->
+    <path
+        android:fillColor="#A3E4D7"
+        android:pathData="M100,22 h10 c4.4,0 8,3.6 8,8 v10 c0,4.4 -3.6,8 -8,8 h-10 c-4.4,0 -8,-3.6 -8,-8 v-10 c0,-4.4 3.6,-8 8,-8 z" />
+</vector>

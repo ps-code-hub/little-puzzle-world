@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">लिटिल पजल वर्ल्ड</string>
+
+    <!-- Home screen -->
+    <string name="home_start_puzzle">पजल शुरू करें</string>
+    <string name="home_categories">श्रेणियाँ</string>
+    <string name="home_my_pictures">मेरी तस्वीरें</string>
+    <string name="home_difficulty">कठिनाई स्तर</string>
+    <string name="home_language">भाषा</string>
+    <string name="home_parent_settings">माता-पिता सेटिंग्स</string>
+
+    <!-- Puzzle modes -->
+    <string name="mode_missing_piece">ख़राब टुकड़ा</string>
+    <string name="mode_complete_puzzle">पूर्ण पजल</string>
+    <string name="puzzle_complete">पजल पूरा हुआ!</string>
+    <string name="great_job">बहुत अच्छा!</string>
+    <string name="well_done">शाबाश!</string>
+    <string name="you_did_it">आपने यह कर दिखाया!</string>
+    <string name="next_puzzle">अगला पजल</string>
+    <string name="play_again">फिर से खेलें</string>
+    <string name="try_again">फिर से कोशिश करें</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">आसान</string>
+    <string name="difficulty_medium">मध्यम</string>
+    <string name="difficulty_challenging">कठिन</string>
+
+    <!-- Languages -->
+    <string name="language_english">अंग्रेज़ी</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_both">दोनों</string>
+
+    <!-- Learning -->
+    <string name="repeat_after_me">मेरे बाद दोहराएं:</string>
+    <string name="can_you_say">क्या आप यह कह सकते हैं?</string>
+    <string name="awesome_speaking">बहुत बढ़िया बोलना!</string>
+    <string name="great_try">बहुत अच्छा प्रयास!</string>
+    <string name="keep_going">चलते रहें!</string>
+
+    <!-- Audio -->
+    <string name="audio_volume">आवाज़</string>
+    <string name="audio_mute">म्यूट</string>
+    <string name="audio_unmute">अनम्यूट करें</string>
+    <string name="audio_replay">फिर से सुनें</string>
+    <string name="speech_practice">बोलने का अभ्यास</string>
+
+    <!-- Parent settings -->
+    <string name="settings_title">माता-पिता सेटिंग्स</string>
+    <string name="settings_upload">कस्टम तस्वीर अपलोड करें</string>
+    <string name="settings_delete">कस्टम तस्वीर हटाएं</string>
+    <string name="settings_manage_vocab">शब्दावली प्रबंधित करें</string>
+    <string name="settings_select_language">भाषा चुनें</string>
+    <string name="settings_select_difficulty">कठिनाई चुनें</string>
+    <string name="settings_volume">ऑडियो आवाज़</string>
+    <string name="settings_speech_practice">बोलने का अभ्यास सक्षम करें</string>
+    <string name="settings_completed">पूरी हुई गतिविधियाँ</string>
+    <string name="settings_reset">स्थानीय प्रगति रीसेट करें</string>
+    <string name="settings_locked">माता-पिता क्षेत्र</string>
+    <string name="settings_unlock_prompt">पेरेंट सेटिंग्स खोलने के लिए दबाकर रखें</string>
+
+    <!-- Custom image -->
+    <string name="custom_name_english">नाम (अंग्रेज़ी)</string>
+    <string name="custom_name_hindi">नाम (हिंदी)</string>
+    <string name="custom_sentence_english">वाक्य (अंग्रेज़ी)</string>
+    <string name="custom_sentence_hindi">वाक्य (हिंदी)</string>
+    <string name="custom_save">तस्वीर सेव करें</string>
+    <string name="custom_delete">हटाएं</string>
+    <string name="custom_pick_photo">फोटो चुनें</string>
+    <string name="custom_preview">पूर्वावलोकन</string>
+    <string name="custom_crop">काटें और स्थान दें</string>
+
+    <!-- Categories -->
+    <string name="category_animals">जानवर</string>
+    <string name="category_birds">पक्षी</string>
+    <string name="category_flowers">फूल</string>
+    <string name="category_plants_trees">पेड़ और पौधे</string>
+    <string name="category_fruits">फल</string>
+    <string name="category_vegetables">सब्जियाँ</string>
+    <string name="category_insects">कीट</string>
+    <string name="category_vehicles">वाहन</string>
+    <string name="category_household">घरेलू वस्तुएँ</string>
+    <string name="category_nature">प्रकृति</string>
+
+    <!-- Generic -->
+    <string name="ok">ठीक है</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="save">सेव करें</string>
+    <string name="delete_confirm_title">तस्वीर हटाएं?</string>
+    <string name="delete_confirm_msg">यह पूर्ववत् नहीं किया जा सकेगा।</string>
+    <string name="progress_saved">प्रगति सेव की गई</string>
+    <string name="offline">ऑफलाइन काम कर रहा है</string>
+</resources>

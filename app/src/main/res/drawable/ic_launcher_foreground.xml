@@ -1,0 +1,20 @@
+<!-- Adaptive icon foreground: mascot face -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group>
+        <clipPath android:name="face">
+            <path android:pathData="M38,48 c-7,0 -12,8 -12,16 c0,9 8,17 12,17 c4,0 8,-4 9,-10 c1,6 5,10 9,10 c4,0 12,-8 12,-17 c0,-8 -5,-16 -12,-16 z" />
+        </clipPath>
+        <path android:fillColor="#F1C40F" android:pathData="M38,48 c-7,0 -12,8 -12,16 c0,9 8,17 12,17 c4,0 8,-4 9,-10 c1,6 5,10 9,10 c4,0 12,-8 12,-17 c0,-8 -5,-16 -12,-16 z" />
+        <!-- Eyes -->
+        <path android:fillColor="#2C3E50" android:pathData="M45,54 c-1.2,0 -2,0.8 -2,2 c0,1.2 0.8,2 2,2 c1.2,0 2,-0.8 2,-2 c0,-1.2 -0.8,-2 -2,-2 z" />
+        <path android:fillColor="#2C3E50" android:pathData="M61,54 c-1.2,0 -2,0.8 -2,2 c0,1.2 0.8,2 2,2 c1.2,0 2,-0.8 2,-2 c0,-1.2 -0.8,-2 -2,-2 z" />
+        <!-- Smile -->
+        <path android:fillColor="#2C3E50" android:pathData="M47,58 Q54,64 61,58" />
+        <!-- Puzzle accent -->
+        <path android:fillColor="#A3E4D7" android:pathData="M84,18 h8 c3.5,0 6.5,2.9 6.5,6.4 v8 c0,3.5 -2.9,6.4 -6.4,6.4 h-8 c-3.5,0 -6.4,-2.9 -6.4,-6.4 v-8 c0,-3.5 2.9,-6.4 6.4,-6.4 z" />
+    </group>
+</vector>

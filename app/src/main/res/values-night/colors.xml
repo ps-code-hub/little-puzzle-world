@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme variant keeps the same vibrant brand colors -->
+    <color name="brand_turquoise">#1ABC9C</color>
+    <color name="brand_yellow">#F1C40F</color>
+    <color name="brand_coral">#FF6B6B</color>
+    <color name="brand_purple">#9B59B6</color>
+    <color name="brand_green">#2ECC71</color>
+    <color name="brand_blue">#3498DB</color>
+    <color name="brand_orange">#E67E22</color>
+
+    <color name="background">#0E2A28</color>
+    <color name="surface">#16403B</color>
+    <color name="surface_variant">#1F5C55</color>
+
+    <color name="text_primary">#FBFFFC</color>
+    <color name="text_secondary">#AEB6BF</color>
+    <color name="text_on_brand">#FFFFFF</color>
+    <color name="text_hint">#6E7D78</color>
+
+    <color name="primary">#1ABC9C</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#A3E4D7</color>
+    <color name="on_primary_container">#003B2E</color>
+    <color name="secondary">#9B59B6</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="error">#FF6B6B</color>
+</resources>

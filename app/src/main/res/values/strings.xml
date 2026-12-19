@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Little Puzzle World</string>
+
+    <!-- Home screen -->
+    <string name="home_start_puzzle">Start Puzzle</string>
+    <string name="home_categories">Categories</string>
+    <string name="home_my_pictures">My Pictures</string>
+    <string name="home_difficulty">Difficulty</string>
+    <string name="home_language">Language</string>
+    <string name="home_parent_settings">Parent Settings</string>
+
+    <!-- Puzzle modes -->
+    <string name="mode_missing_piece">Missing Piece</string>
+    <string name="mode_complete_puzzle">Complete Puzzle</string>
+    <string name="puzzle_complete">Puzzle Complete!</string>
+    <string name="great_job">Great job!</string>
+    <string name="well_done">Well done!</string>
+    <string name="you_did_it">You did it!</string>
+    <string name="next_puzzle">Next Puzzle</string>
+    <string name="play_again">Play Again</string>
+    <string name="try_again">Try Again</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_challenging">Challenging</string>
+
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_both">Both</string>
+
+    <!-- Learning -->
+    <string name="repeat_after_me">Repeat after me:</string>
+    <string name="can_you_say">Can you say this?</string>
+    <string name="awesome_speaking">Awesome speaking!</string>
+    <string name="great_try">Great try!</string>
+    <string name="keep_going">Keep going!</string>
+
+    <!-- Audio -->
+    <string name="audio_volume">Volume</string>
+    <string name="audio_mute">Mute</string>
+    <string name="audio_unmute">Unmute</string>
+    <string name="audio_replay">Replay</string>
+    <string name="speech_practice">Speech Practice</string>
+
+    <!-- Parent settings -->
+    <string name="settings_title">Parent Settings</string>
+    <string name="settings_upload">Upload Custom Picture</string>
+    <string name="settings_delete">Delete Custom Picture</string>
+    <string name="settings_manage_vocab">Manage Vocabulary</string>
+    <string name="settings_select_language">Select Language</string>
+    <string name="settings_select_difficulty">Select Difficulty</string>
+    <string name="settings_volume">Audio Volume</string>
+    <string name="settings_speech_practice">Enable Speech Practice</string>
+    <string name="settings_completed">Completed Activities</string>
+    <string name="settings_reset">Reset Local Progress</string>
+    <string name="settings_locked">Parent Area</string>
+    <string name="settings_unlock_prompt">Tap and hold to open parent settings</string>
+
+    <!-- Custom image -->
+    <string name="custom_name_english">Name (English)</string>
+    <string name="custom_name_hindi">नाम (हिंदी)</string>
+    <string name="custom_sentence_english">Sentence (English)</string>
+    <string name="custom_sentence_hindi">वाक्य (हिंदी)</string>
+    <string name="custom_save">Save Picture</string>
+    <string name="custom_delete">Delete</string>
+    <string name="custom_pick_photo">Choose Photo</string>
+    <string name="custom_preview">Preview</string>
+    <string name="custom_crop">Crop &amp; Position</string>
+
+    <!-- Categories -->
+    <string name="category_animals">Animals</string>
+    <string name="category_birds">Birds</string>
+    <string name="category_flowers">Flowers</string>
+    <string name="category_plants_trees">Plants &amp; Trees</string>
+    <string name="category_fruits">Fruits</string>
+    <string name="category_vegetables">Vegetables</string>
+    <string name="category_insects">Insects</string>
+    <string name="category_vehicles">Vehicles</string>
+    <string name="category_household">Household Objects</string>
+    <string name="category_nature">Nature</string>
+
+    <!-- Generic -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete_confirm_title">Delete picture?</string>
+    <string name="delete_confirm_msg">This cannot be undone.</string>
+    <string name="progress_saved">Progress saved</string>
+    <string name="offline">Working offline</string>
+</resources>
