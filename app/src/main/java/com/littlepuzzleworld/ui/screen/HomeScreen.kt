@@ -18,15 +18,13 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.shape.RoundedCornerShape
 import com.littlepuzzleworld.domain.repository.PictureRepository
-import androidx.navigation.NavController
 
 @Composable
 fun HomeScreen(
     repository: PictureRepository,
     onStartPuzzle: () -> Unit,
     onMyPictures: () -> Unit,
-    onParentSettings: () -> Unit,
-    navController: NavController
+    onParentSettings: () -> Unit
 ) {
     Column(
         modifier = Modifier.fillMaxSize().padding(16.dp),

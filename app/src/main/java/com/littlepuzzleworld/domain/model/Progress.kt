@@ -8,5 +8,6 @@ data class Progress(
     var piecesPlaced: Int = 0,
     var totalPieces: Int = 0,
     var completed: Boolean = false,
-    var lastAttemptedAt: Long = System.currentTimeMillis()
+    var lastAttemptedAt: Long = System.currentTimeMillis(),
+    val timeTakenSeconds: Long = 0
 )

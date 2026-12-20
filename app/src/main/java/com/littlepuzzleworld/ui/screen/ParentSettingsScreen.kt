@@ -9,15 +9,17 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.icons.default.AboutArrowBack
+import androidx.compose.material3.icons.filled.ArrowBack
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.shape.RoundedCornerShape
 import com.littlepuzzleworld.domain.repository.PictureRepository
+import com.littlepuzzleworld.domain.model.CompletedActivity
 import androidx.navigation.NavController
 
 @Composable
@@ -38,7 +40,7 @@ fun ParentSettingsScreen(
         ) {
             IconButton(onClick = onBack) {
                 Icon(
-                    imageVector = AboutArrowBack,
+                    imageVector = ArrowBack,
                     contentDescription = "Back"
                 )
             }
@@ -87,7 +89,7 @@ fun ParentSettingsScreen(
 
 @Composable
 private fun CompletedItem(
-    activity: com.littlepuzzleworld.domain.model.CompletedActivity
+    activity: CompletedActivity
 ) {
     Row(
         modifier = Modifier.fillMaxWidth(),
@@ -107,6 +109,3 @@ private fun CompletedItem(
     }
     androidx.compose.material3.Divider()
 }
-
-@Composable
-private fun Spacer(modifier: Modifier) = androidx.compose.foundation.layout.Spacer(modifier = modifier)

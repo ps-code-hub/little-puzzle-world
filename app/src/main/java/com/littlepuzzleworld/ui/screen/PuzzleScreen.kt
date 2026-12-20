@@ -10,7 +10,7 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.icons.default.AboutArrowBack
+import androidx.compose.material3.icons.filled.ArrowBack
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.mutableStateOf
@@ -50,7 +50,7 @@ fun PuzzleScreen(
         ) {
             IconButton(onClick = onBack) {
                 Icon(
-                    imageVector = AboutArrowBack,
+                    imageVector = ArrowBack,
                     contentDescription = "Back"
                 )
             }
@@ -144,7 +144,7 @@ private fun PuzzlePiece(
             containerColor = color.copy(alpha = 0.2f)
         )
     ) {
-        androidx.compose.foundation.layout.Box(
+        Box(
             modifier = Modifier.fillMaxSize(),
             contentAlignment = Alignment.Center
         ) {

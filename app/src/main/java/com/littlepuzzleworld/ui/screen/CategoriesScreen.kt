@@ -10,17 +10,20 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.icons.filled.ArrowBack
-import androidx.compose.material3.icons.default.AboutArrowBack
+import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.shape.RoundedCornerShape
 import com.littlepuzzleworld.domain.repository.PictureRepository
+import com.littlepuzzleworld.domain.model.Picture
 import androidx.navigation.NavController
+import com.littlepuzzleworld.ui.viewmodel.CategoriesViewModel
+import androidx.lifecycle.viewmodel.compose.viewModel
 
 @Composable
 fun CategoriesScreen(
@@ -29,7 +32,7 @@ fun CategoriesScreen(
     onBack: () -> Unit,
     navController: NavController
 ) {
-    val viewModel = androidx.lifecycle.viewmodel.compose.viewModel<CategoriesViewModel> {
+    val viewModel = viewModel<CategoriesViewModel> {
         CategoriesViewModel(repository)
     }
     val categories by viewModel.categories.collectAsState()
@@ -45,8 +48,8 @@ fun CategoriesScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             IconButton(onClick = onBack) {
-                androidx.compose.material3.Icon(
-                    imageVector = AboutArrowBack,
+                Icon(
+                    imageVector = ArrowBack,
                     contentDescription = "Back"
                 )
             }
@@ -108,10 +111,8 @@ private fun CategoryCard(
         modifier = Modifier.fillMaxWidth().clickable { onClick() },
         shape = RoundedCornerShape(16.dp)
     ) {
-        androidx.compose.foundation.layout.Row(
-            modifier = androidx.compose.foundation.layout.RowScope Modifier
-                .fillMaxWidth()
-                .padding(16.dp),
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(16.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
@@ -119,9 +120,7 @@ private fun CategoryCard(
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSurface
             )
-            androidx.compose.foundation.layout.Spacer(
-                modifier = Modifier.weight(1f)
-            )
+            Spacer(modifier = Modifier.weight(1f))
             Text(
                 text = "$pictureCount puzzles",
                 style = MaterialTheme.typography.bodySmall,
@@ -133,17 +132,15 @@ private fun CategoryCard(
 
 @Composable
 private fun CategoryCard(
-    picture: com.littlepuzzleworld.domain.model.Picture,
+    picture: Picture,
     onClick: () -> Unit
 ) {
     Card(
         modifier = Modifier.fillMaxWidth().clickable { onClick() },
         shape = RoundedCornerShape(16.dp)
     ) {
-        androidx.compose.foundation.layout.Row(
-            modifier = androidx.compose.foundation.layout.RowScope Modifier
-                .fillMaxWidth()
-                .padding(16.dp),
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(16.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
@@ -151,9 +148,7 @@ private fun CategoryCard(
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSurface
             )
-            androidx.compose.foundation.layout.Spacer(
-                modifier = Modifier.weight(1f)
-            )
+            Spacer(modifier = Modifier.weight(1f))
             Text(
                 text = "${picture.pieceCount} pieces",
                 style = MaterialTheme.typography.bodySmall,
@@ -162,6 +157,3 @@ private fun CategoryCard(
         }
     }
 }
-
-@Composable
-private fun Spacer(modifier: Modifier) = androidx.compose.foundation.layout.Spacer(modifier = modifier)
