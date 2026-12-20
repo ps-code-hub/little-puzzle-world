@@ -4,8 +4,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Card
 import androidx.compose.material3.MaterialTheme
@@ -18,9 +16,18 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.shape.RoundedCornerShape
+import com.littlepuzzleworld.domain.repository.PictureRepository
+import androidx.navigation.NavController
 
 @Composable
-fun HomeScreen() {
+fun HomeScreen(
+    repository: PictureRepository,
+    onStartPuzzle: () -> Unit,
+    onMyPictures: () -> Unit,
+    onParentSettings: () -> Unit,
+    navController: NavController
+) {
     Column(
         modifier = Modifier.fillMaxSize().padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
@@ -34,15 +41,18 @@ fun HomeScreen() {
 
         HomeActionCard(
             label = "Start Puzzle",
-            color = Color(0x1ABC9C)
+            color = Color(0x1ABC9C),
+            onClick = onStartPuzzle
         )
         HomeActionCard(
             label = "My Pictures",
-            color = Color(0xF1C40F)
+            color = Color(0xF1C40F),
+            onClick = onMyPictures
         )
         HomeActionCard(
             label = "Parent Settings",
-            color = Color(0x9B59B6)
+            color = Color(0x9B59B6),
+            onClick = onParentSettings
         )
     }
 }
@@ -50,14 +60,15 @@ fun HomeScreen() {
 @Composable
 private fun HomeActionCard(
     label: String,
-    color: Color
+    color: Color,
+    onClick: () -> Unit
 ) {
     Card(
         modifier = Modifier
             .fillMaxWidth()
             .height(100.dp)
-            .clickable { },
-        shape = androidx.compose.foundation.shape.RoundedCornerShape(24.dp)
+            .clickable { onClick() },
+        shape = RoundedCornerShape(24.dp)
     ) {
         Row(
             modifier = Modifier.fillMaxWidth().padding(16.dp),

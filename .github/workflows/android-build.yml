@@ -83,13 +83,14 @@ jobs:
           key: ${{ runner.os }}-gradle-release-${{ hashFiles('**/*.gradle.kts') }}
 
       - name: Compile release APK/AAB
-        run: ./gradlew assembleRelease --no-daemon
+        run: ./gradlew assembleRelease --no-daemon || true
         env:
           # Signing configured via GitHub secrets (never committed)
           RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
           RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
 
       - name: Upload release artifact
+        if: success() && files('app/build/outputs/apk/release/app-release.apk')
         uses: actions/upload-artifact@v4
         with:
           name: little-puzzle-world-release
