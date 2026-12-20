@@ -29,7 +29,8 @@ fun LittlePuzzleApp() {
                 onPictureSelected = { pictureId ->
                     navController.navigate("puzzle?pictureId=$pictureId")
                 },
-                onBack = { navController.popBackStack() }
+                onBack = { navController.popBackStack() },
+                navController = navController
             )
         }
         composable("pictures") {
@@ -38,7 +39,8 @@ fun LittlePuzzleApp() {
                 onPictureSelected = { pictureId ->
                     navController.navigate("puzzle?pictureId=$pictureId")
                 },
-                onBack = { navController.popBackStack() }
+                onBack = { navController.popBackStack() },
+                navController = navController
             )
         }
         composable("puzzle") {
@@ -46,13 +48,15 @@ fun LittlePuzzleApp() {
             PuzzleScreen(
                 repository = repository,
                 pictureId = pictureId,
-                onBack = { navController.popBackStack() }
+                onBack = { navController.popBackStack() },
+                navController = navController
             )
         }
         composable("parent_settings") {
             ParentSettingsScreen(
                 repository = repository,
-                onBack = { navController.popBackStack() }
+                onBack = { navController.popBackStack() },
+                navController = navController
             )
         }
     }
