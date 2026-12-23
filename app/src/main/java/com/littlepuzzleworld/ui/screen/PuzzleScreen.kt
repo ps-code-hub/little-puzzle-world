@@ -54,10 +54,7 @@ fun PuzzleScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             IconButton(onClick = onBack) {
-                Icon(
-                    imageVector = Icons.Default.ArrowBack,
-                    contentDescription = "Back"
-                )
+                Text(text = "←")
             }
             Text(
                 text = picture?.name ?: "Puzzle",
